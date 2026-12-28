@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\back end.net\\ConsoleApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\part1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\part1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\delivricenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\delivricenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|d:\\back end.net\\consoleapp2\\consoleapp2\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB067BC-9E00-4BD1-8FDC-C14B1932395D}|ConsoleApp2\\assignment9.csproj|solutionrelative:consoleapp2\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "internationalshipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\internationalshipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\internationalshipment.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\internationalshipment.cs",
+              "RelativeToolTip": "ConsoleApp2\\internationalshipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T23:06:23.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "expressshipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\expressshipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\expressshipment.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\expressshipment.cs",
+              "RelativeToolTip": "ConsoleApp2\\expressshipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T23:06:14.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "standardshipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\standardshipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\standardshipment.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\standardshipment.cs",
+              "RelativeToolTip": "ConsoleApp2\\standardshipment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T23:05:48.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeliveryUtilities.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\DeliveryUtilities.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\DeliveryUtilities.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\DeliveryUtilities.cs",
+              "RelativeToolTip": "ConsoleApp2\\DeliveryUtilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T22:46:36.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "shipment.tracking.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\shipment.tracking.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\shipment.tracking.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\shipment.tracking.cs",
+              "RelativeToolTip": "ConsoleApp2\\shipment.tracking.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T22:04:08.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T21:34:41.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "part1.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\part1.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\part1.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\part1.cs",
+              "RelativeToolTip": "ConsoleApp2\\part1.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T21:27:46.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "shipmentExtensions.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\shipmentExtensions.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\shipmentExtensions.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\shipmentExtensions.cs",
+              "RelativeToolTip": "ConsoleApp2\\shipmentExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T22:49:05.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "shipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\shipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\shipment.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\shipment.cs",
+              "RelativeToolTip": "ConsoleApp2\\shipment.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T21:54:38.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeliveryReport.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\DeliveryReport.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\DeliveryReport.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\DeliveryReport.cs",
+              "RelativeToolTip": "ConsoleApp2\\DeliveryReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T21:42:19.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "delivricenter.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\delivricenter.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\delivricenter.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\delivricenter.cs",
+              "RelativeToolTip": "ConsoleApp2\\delivricenter.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T21:39:06.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "delivery.cs",
+              "DocumentMoniker": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\delivery.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\delivery.cs",
+              "ToolTip": "D:\\back end.net\\ConsoleApp2\\ConsoleApp2\\delivery.cs",
+              "RelativeToolTip": "ConsoleApp2\\delivery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T21:47:45.287Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

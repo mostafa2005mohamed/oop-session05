@@ -1,0 +1,15 @@
+D:\back end.net\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment9.exe
+D:\back end.net\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment9.deps.json
+D:\back end.net\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment9.runtimeconfig.json
+D:\back end.net\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment9.dll
+D:\back end.net\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment9.pdb
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.GeneratedMSBuildEditorConfig.editorconfig
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.AssemblyInfoInputs.cache
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.AssemblyInfo.cs
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.csproj.CoreCompileInputs.cache
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.dll
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\refint\assignment9.dll
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.pdb
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment9.genruntimeconfig.cache
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\ref\assignment9.dll
+D:\back end.net\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignme.EF538CB5.Up2Date
